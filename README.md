@@ -14,11 +14,11 @@ x install nb
 
 ## Code insight
 
-Total: **25,822** lines of code across **41** files in the top 5 languages.
+Total: **25,827** lines of code across **41** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Bash | 23,490 | 2,161 | 3,163 | 14 |
+| Bash | 23,495 | 2,161 | 3,163 | 14 |
 | Html | 881 | 39 | 105 | 18 |
 | Go | 595 | 158 | 165 | 7 |
 | Sass | 500 | 21 | 127 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `7.25.6` (2026-10-31)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-12-17
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 8,507 · **Forks**: 262 · **Open issues**: 333 · **Contributors**: 31
+- **Stars**: 8,508 · **Forks**: 261 · **Open issues**: 333 · **Contributors**: 31
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 44 · **Open PRs**: 11 · **Closed issues**: 187 · **Open issues**: 146 · **Commits**: 7875
+- **Releases**: 21 · **Merged PRs**: 44 · **Open PRs**: 11 · **Closed issues**: 187 · **Open issues**: 146 · **Commits**: 7876
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last60d | 2026-10-17 | 1 | 0 | 2 | 0 | 1 | 0 |
-| 90d | 2026-09-17 | 1 | 0 | 2 | 0 | 2 | 0 |
-| last180d | 2026-06-19 | 2 | 0 | 2 | 0 | 5 | 0 |
-| 360d | 2025-12-21 | 9 | 0 | 3 | 6 | 17 | 0 |
-| last720d | 2024-12-26 | 21 | 14 | 7 | 29 | 35 | 312 |
+| 30d | 2026-11-18 | 0 | 0 | 2 | 0 | 1 | 3 |
+| last60d | 2026-10-19 | 1 | 0 | 2 | 0 | 1 | 10 |
+| 90d | 2026-09-19 | 1 | 0 | 2 | 0 | 2 | 10 |
+| last180d | 2026-06-21 | 2 | 0 | 2 | 0 | 5 | 47 |
+| 360d | 2025-12-23 | 9 | 0 | 3 | 6 | 17 | 100 |
+| last720d | 2024-12-28 | 21 | 14 | 7 | 29 | 35 | 312 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for nb lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T16:13:25Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:25:13Z._
