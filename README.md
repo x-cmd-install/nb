@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,508 · **Forks**: 261 · **Open issues**: 333 · **Contributors**: 31
+- **Stars**: 8,509 · **Forks**: 261 · **Open issues**: 333 · **Contributors**: 31
 
 ## Totals (cumulative)
 
@@ -58,18 +58,28 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 2 | 0 | 1 | 3 |
-| last60d | 2026-10-19 | 1 | 0 | 2 | 0 | 1 | 10 |
-| 90d | 2026-09-19 | 1 | 0 | 2 | 0 | 2 | 10 |
-| last180d | 2026-06-21 | 2 | 0 | 2 | 0 | 5 | 47 |
-| 360d | 2025-12-23 | 9 | 0 | 3 | 6 | 17 | 100 |
-| last720d | 2024-12-28 | 21 | 14 | 7 | 29 | 35 | 312 |
+| 30d | 2026-11-19 | 0 | 0 | 2 | 0 | 1 | 3 |
+| last60d | 2026-10-20 | 1 | 0 | 2 | 0 | 1 | 10 |
+| 90d | 2026-09-20 | 1 | 0 | 2 | 0 | 2 | 10 |
+| last180d | 2026-06-22 | 2 | 0 | 2 | 0 | 5 | 47 |
+| 360d | 2025-12-24 | 9 | 0 | 3 | 6 | 17 | 100 |
+| last720d | 2024-12-29 | 21 | 14 | 7 | 29 | 35 | 312 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [nb](https://github.com/xwmx/nb/releases/download/7.25.6/nb) | 747.0 KiB | `other` |
+
+## Distribution status
+
+Reported by **21** distros on [repology.org](https://repology.org/project/nb). **3** are ✅ on the latest upstream release, **16** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `7.25.5` | ⚠️ outdated |
+| Alpine edge | `7.24.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -80,4 +90,4 @@ Install metadata for nb lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:25:13Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:05:30Z._
