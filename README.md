@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,509 · **Forks**: 261 · **Open issues**: 333 · **Contributors**: 31
+- **Stars**: 8,511 · **Forks**: 263 · **Open issues**: 333 · **Contributors**: 31
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 44 · **Open PRs**: 11 · **Closed issues**: 187 · **Open issues**: 146 · **Commits**: 7876
+- **Releases**: 21 · **Merged PRs**: 44 · **Open PRs**: 12 · **Closed issues**: 187 · **Open issues**: 146 · **Commits**: 7876
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 2 | 0 | 1 | 3 |
-| last60d | 2026-10-20 | 1 | 0 | 2 | 0 | 1 | 10 |
-| 90d | 2026-09-20 | 1 | 0 | 2 | 0 | 2 | 10 |
-| last180d | 2026-06-22 | 2 | 0 | 2 | 0 | 5 | 47 |
-| 360d | 2025-12-24 | 9 | 0 | 3 | 6 | 17 | 100 |
-| last720d | 2024-12-29 | 21 | 14 | 7 | 29 | 35 | 312 |
+| 30d | 2026-11-20 | 0 | 0 | 3 | 0 | 1 | 3 |
+| last60d | 2026-10-21 | 1 | 0 | 3 | 0 | 1 | 10 |
+| 90d | 2026-09-21 | 1 | 0 | 3 | 0 | 2 | 10 |
+| last180d | 2026-06-23 | 2 | 0 | 3 | 0 | 5 | 47 |
+| 360d | 2025-12-25 | 9 | 0 | 4 | 6 | 17 | 100 |
+| last720d | 2024-12-30 | 21 | 14 | 8 | 29 | 35 | 311 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for nb lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:05:30Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:04:17Z._
