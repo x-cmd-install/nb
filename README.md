@@ -14,11 +14,11 @@ x install nb
 
 ## Code insight
 
-Total: **25,827** lines of code across **41** files in the top 5 languages.
+Total: **25,832** lines of code across **41** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Bash | 23,495 | 2,161 | 3,163 | 14 |
+| Bash | 23,500 | 2,161 | 3,164 | 14 |
 | Html | 881 | 39 | 105 | 18 |
 | Go | 595 | 158 | 165 | 7 |
 | Sass | 500 | 21 | 127 | 1 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `7.25.6` (2026-10-31)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-27
 - **Assets in release**: 1
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 44 · **Open PRs**: 12 · **Closed issues**: 187 · **Open issues**: 146 · **Commits**: 7876
+- **Releases**: 21 · **Merged PRs**: 44 · **Open PRs**: 12 · **Closed issues**: 187 · **Open issues**: 146 · **Commits**: 7878
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 3 | 0 | 1 | 1 |
-| last60d | 2026-10-27 | 1 | 0 | 3 | 0 | 1 | 10 |
-| 90d | 2026-09-27 | 1 | 0 | 3 | 0 | 2 | 10 |
-| last180d | 2026-06-29 | 2 | 0 | 3 | 0 | 5 | 47 |
-| 360d | 2025-12-31 | 9 | 0 | 4 | 6 | 16 | 99 |
-| last720d | 2025-01-05 | 21 | 14 | 8 | 29 | 35 | 311 |
+| 30d | 2026-11-28 | 0 | 0 | 2 | 0 | 1 | 3 |
+| last60d | 2026-10-29 | 1 | 0 | 3 | 0 | 1 | 6 |
+| 90d | 2026-09-29 | 1 | 0 | 3 | 0 | 2 | 12 |
+| last180d | 2026-07-01 | 2 | 0 | 3 | 0 | 5 | 48 |
+| 360d | 2026-01-02 | 9 | 0 | 4 | 6 | 16 | 101 |
+| last720d | 2025-01-07 | 21 | 14 | 8 | 29 | 35 | 313 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for nb lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T07:00:39Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:54:58Z._
